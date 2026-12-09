@@ -3,6 +3,7 @@
  * replace the translated ones. A call of one reaches the dispatcher (the JIT leaves its first
  * instruction untranslated) and bbcpu_step runs it. BB_RECOMP_OFF=OFFSET,... leaves chosen ones to
  * the translator (to find a wrong one by bisection). */
+#define _GNU_SOURCE
 #include <setjmp.h>
 #include <Zydis/Zydis.h>
 #include <string.h>
